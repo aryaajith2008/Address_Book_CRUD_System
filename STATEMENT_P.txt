@@ -1,0 +1,18 @@
+PROBLEM
+
+The need for a simple, fast, and accessible tool to digitally manage and organize contact information. Existing manual methods (such as paper records or basic text files) are prone to disorganization, data inconsistency, and inefficient retrieval, making it difficult for users to quickly look up, update, or verify contact details.
+
+SCOPE OF THE PROJECT
+
+Core Functionality (CRUD): The system's primary focus is the successful implementation of the four basic operations: Create, Read, Update, and Delete contact records via a menu-driven interface.
+Simple User Interface (CLI): Interaction is limited to a basic Command-Line Interface (CLI) using standard Python input and output functions (input() and print()).
+In-Memory Data Storage: The contact data is stored only in a Python Dictionary during the runtime session.
+
+TARGET USERS
+
+The Address Book CRUD System is a simple Python application designed to demonstrate the four fundamental data operations: Create, Read, Update, and Delete (CRUD). Its architecture separates the CLI menu from the logic, using a Python Dictionary for efficient, in-memory data storage. The key project challenge is the lack of data persistence (data is lost upon closing). Future plans focus on adding file handling (JSON) and migrating the code to an Object-Oriented Programming (OOP) structure.
+
+HIGH LEVEL FEATURES
+
+The system is a standalone, menu-driven CLI application providing full CRUD capabilities (Create, Read, Update, Delete) for contact management. It uses a Python Dictionary for highly efficient, in-memory data access and adheres to a clear three-part architectural separation (Interface, Logic, Data) for code clarity.
+
